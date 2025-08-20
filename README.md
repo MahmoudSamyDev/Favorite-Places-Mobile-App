@@ -1,6 +1,6 @@
 # Favourite Places - Technical Documentation
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 
